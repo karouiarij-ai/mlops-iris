@@ -27,7 +27,6 @@ def train():
 
     # 4. Start MLflow run
     with mlflow.start_run():
-
         model.fit(X_train, y_train)
 
         predictions = model.predict(X_test)
